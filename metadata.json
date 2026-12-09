@@ -1,0 +1,6 @@
+{
+  "name": "CodeLens",
+  "description": "Intelligent Multi-Language Code Analysis and DSA Visualization Platform for understanding code logic, estimating algorithm complexity, and visualizing data structures and algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
