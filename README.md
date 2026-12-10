@@ -1,4 +1,7 @@
 # CodeLens
+## 🌐 Live Website
+
+[Click here to open CodeLens](https://ai.studio/apps/348cbfa9-5329-4e88-a7b9-7ca31fa3b3e1)
 
 **Intelligent Multi-Language Code Analysis and DSA Visualization Platform**
 
